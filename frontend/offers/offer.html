@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Ordergo | Non Veg menu</title>
+  <title>Ordergo | Special Offers</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet" />
@@ -29,14 +29,14 @@
       </a>
 
       <nav class="nav__links" aria-label="Main">
-        <a href="/main/out/ordergo.html">Home</a>
-        <a href="/browsemenu-page fix/browsemenu/searchfood.html">Browse Menu</a>
-        <a href="/offer-pagefix/offers/offer.html">Special Offers</a>
-        <a href="/vegfood (1)fix/vegfood/veg.html" class="is-active" aria-current="page">Restaurant</a>
-        <a href="/orderpage (1)fix/orderpage/order.html">Track Order</a>
+        <a href="../home/ordergo.html">Home</a>
+        <a href="../browse/searchfood.html">Browse Menu</a>
+        <a href="offer.html" class="is-active" aria-current="page">Special Offers</a>
+        <a href="../menus/veg/veg.html">Restaurant</a>
+        <a href="../order/order.html">Track Order</a>
       </nav>
 
-      <a class="login" href="/main/out/login.html">
+      <a class="login" href="../home/login.html">
         <img src="male-user0.png" alt="" />
         Login
       </a>
@@ -59,22 +59,22 @@
     </div>
 
     <div class="chips" role="group" aria-label="Categories">
-     <a href="/offer-pagefix/offers/offer.html"> <button type="button" class="chip" aria-pressed="false">Offers</button></a>
-      <a href="/vegfood (1)fix/vegfood/veg.html"><button type="button" class="chip" aria-pressed="false">Veg</button></a>
-    <a href="#">  <button type="button" class="chip is-selected" aria-pressed="true">Non Veg</button></a>
-    <a href="/friedrice_pagefix/friedrice/friedrice.html"> <button type="button" class="chip" aria-pressed="false">Fried Rice</button></a>
-     <a href="/briyanipage (1)fix/briyani/briyani.html"> <button type="button" class="chip" aria-pressed="false">Briyani</button></a>
-     <a href="/dessertpage (1)fix/dessert/dessert.html"> <button type="button" class="chip" aria-pressed="false">Desserts</button></a>
+     <a href="#"> <button type="button" class="chip is-selected" aria-pressed="true">Offers</button></a>
+     <a href="../menus/veg/veg.html"> <button type="button" class="chip" aria-pressed="false">Veg</button></a>
+     <a href="../menus/nonveg/nonveg.html"><button type="button" class="chip" aria-pressed="false">Non Veg</button></a>
+     <a href="../menus/friedrice/friedrice.html"> <button type="button" class="chip" aria-pressed="false">Fried Rice</button></a>
+    <a href="../menus/biryani/briyani.html"><button type="button" class="chip" aria-pressed="false">Biryani</button></a>
+     <a href="../menus/desserts/dessert.html"> <button type="button" class="chip" aria-pressed="false">Desserts</button></a>
     </div>
 
-    <h2 class="section-title" id="menu">Non Vegetarian</h2>
+    <h2 class="section-title" id="menu">Special Offers</h2>
 
     <div class="grid" id="grid">
-        <article class="card" data-name="mutton biryani">
+        <article class="card" data-name="geetham veg">
           <div class="card__media">
-            <img src="mutton-biryani.jpg" alt="Mutton Biryani" loading="lazy" />
+            <img src="_9-cdab-6-d-5-f-275-b-8-d-2532-e-3878134-ddbda-10.png" alt="Geetham Veg" loading="lazy" />
             <span class="tag">Promoted</span>
-            <button class="bookmark" type="button" aria-pressed="false" aria-label="Save Mutton Biryani">
+            <button class="bookmark" type="button" aria-pressed="false" aria-label="Save Geetham Veg">
               <svg width="18" height="20"><use href="#i-bookmark" /></svg>
             </button>
             <span class="rating">4.3 <svg width="12" height="11"><use href="#i-star" /></svg></span>
@@ -82,25 +82,20 @@
           </div>
           <div class="card__body">
             <div class="card__info">
-              <h3>Mutton Biryani</h3>
-              <p class="cuisine">Biryani, Desserts, Kacchi</p>
-              <p class="price">Price Range <strong>₹250-₹550</strong></p>
+              <h3>Geetham Veg</h3>
+              <p class="cuisine">Restaurant</p>
+              <p class="price">Discount <strong>40% OFF</strong></p>
             </div>
             <div class="action">
-              <button class="add" type="button">ADD</button>
-              <div class="stepper" hidden>
-                <button type="button" class="stepper__btn" data-step="-1" aria-label="Remove one Mutton Biryani">&minus;</button>
-                <span class="stepper__qty" aria-live="polite">1</span>
-                <button type="button" class="stepper__btn" data-step="1" aria-label="Add one more Mutton Biryani">+</button>
-              </div>
+              <button class="add" type="button">VIEW</button>
             </div>
           </div>
         </article>
-        <article class="card" data-name="chicken lollipop">
+        <article class="card" data-name="ss hyderabad">
           <div class="card__media">
-            <img src="chicken-lollipop.jpg" alt="Chicken Lollipop" loading="lazy" />
+            <img src="rectangle-10.png" alt="SS Hyderabad" loading="lazy" />
             <span class="tag">Promoted</span>
-            <button class="bookmark" type="button" aria-pressed="false" aria-label="Save Chicken Lollipop">
+            <button class="bookmark" type="button" aria-pressed="false" aria-label="Save SS Hyderabad">
               <svg width="18" height="20"><use href="#i-bookmark" /></svg>
             </button>
             <span class="rating">4.3 <svg width="12" height="11"><use href="#i-star" /></svg></span>
@@ -108,25 +103,20 @@
           </div>
           <div class="card__body">
             <div class="card__info">
-              <h3>Chicken Lollipop</h3>
-              <p class="cuisine">Biryani, Desserts, Kacchi</p>
-              <p class="price">Price Range <strong>₹250-₹550</strong></p>
+              <h3>SS Hyderabad</h3>
+              <p class="cuisine">Restaurant</p>
+              <p class="price">Discount <strong>20% OFF</strong></p>
             </div>
             <div class="action">
-              <button class="add" type="button">ADD</button>
-              <div class="stepper" hidden>
-                <button type="button" class="stepper__btn" data-step="-1" aria-label="Remove one Chicken Lollipop">&minus;</button>
-                <span class="stepper__qty" aria-live="polite">1</span>
-                <button type="button" class="stepper__btn" data-step="1" aria-label="Add one more Chicken Lollipop">+</button>
-              </div>
+              <button class="add" type="button">VIEW</button>
             </div>
           </div>
         </article>
-        <article class="card" data-name="chicken biryani">
+        <article class="card" data-name="dominos pizza">
           <div class="card__media">
-            <img src="chicken-biryani.jpg" alt="Chicken Biryani" loading="lazy" />
+            <img src="rectangle-80.png" alt="Dominos pizza" loading="lazy" />
             <span class="tag">Promoted</span>
-            <button class="bookmark" type="button" aria-pressed="false" aria-label="Save Chicken Biryani">
+            <button class="bookmark" type="button" aria-pressed="false" aria-label="Save Dominos pizza">
               <svg width="18" height="20"><use href="#i-bookmark" /></svg>
             </button>
             <span class="rating">4.3 <svg width="12" height="11"><use href="#i-star" /></svg></span>
@@ -134,25 +124,20 @@
           </div>
           <div class="card__body">
             <div class="card__info">
-              <h3>Chicken Biryani</h3>
-              <p class="cuisine">Biryani, Desserts, Kacchi</p>
-              <p class="price">Price Range <strong>₹250-₹550</strong></p>
+              <h3>Dominos pizza</h3>
+              <p class="cuisine">Restaurant</p>
+              <p class="price">Discount <strong>17% OFF</strong></p>
             </div>
             <div class="action">
-              <button class="add" type="button">ADD</button>
-              <div class="stepper" hidden>
-                <button type="button" class="stepper__btn" data-step="-1" aria-label="Remove one Chicken Biryani">&minus;</button>
-                <span class="stepper__qty" aria-live="polite">1</span>
-                <button type="button" class="stepper__btn" data-step="1" aria-label="Add one more Chicken Biryani">+</button>
-              </div>
+              <button class="add" type="button">VIEW</button>
             </div>
           </div>
         </article>
-        <article class="card" data-name="mutton curry">
+        <article class="card" data-name="geetham veg">
           <div class="card__media">
-            <img src="mutton-curry.jpg" alt="Mutton Curry" loading="lazy" />
+            <img src="rectangle-10.png" alt="Geetham Veg" loading="lazy" />
             <span class="tag">Promoted</span>
-            <button class="bookmark" type="button" aria-pressed="false" aria-label="Save Mutton Curry">
+            <button class="bookmark" type="button" aria-pressed="false" aria-label="Save Geetham Veg">
               <svg width="18" height="20"><use href="#i-bookmark" /></svg>
             </button>
             <span class="rating">4.3 <svg width="12" height="11"><use href="#i-star" /></svg></span>
@@ -160,25 +145,20 @@
           </div>
           <div class="card__body">
             <div class="card__info">
-              <h3>Mutton Curry</h3>
-              <p class="cuisine">Biryani, Desserts, Kacchi</p>
-              <p class="price">Price Range <strong>₹250-₹550</strong></p>
+              <h3>Geetham Veg</h3>
+              <p class="cuisine">Restaurant</p>
+              <p class="price">Discount <strong>40% OFF</strong></p>
             </div>
             <div class="action">
-              <button class="add" type="button">ADD</button>
-              <div class="stepper" hidden>
-                <button type="button" class="stepper__btn" data-step="-1" aria-label="Remove one Mutton Curry">&minus;</button>
-                <span class="stepper__qty" aria-live="polite">1</span>
-                <button type="button" class="stepper__btn" data-step="1" aria-label="Add one more Mutton Curry">+</button>
-              </div>
+              <button class="add" type="button">VIEW</button>
             </div>
           </div>
         </article>
-        <article class="card" data-name="chicken curry">
+        <article class="card" data-name="ss hyderabad">
           <div class="card__media">
-            <img src="chicken-curry.jpg" alt="Chicken Curry" loading="lazy" />
+            <img src="_9-cdab-6-d-5-f-275-b-8-d-2532-e-3878134-ddbda-10.png" alt="SS Hyderabad" loading="lazy" />
             <span class="tag">Promoted</span>
-            <button class="bookmark" type="button" aria-pressed="false" aria-label="Save Chicken Curry">
+            <button class="bookmark" type="button" aria-pressed="false" aria-label="Save SS Hyderabad">
               <svg width="18" height="20"><use href="#i-bookmark" /></svg>
             </button>
             <span class="rating">4.3 <svg width="12" height="11"><use href="#i-star" /></svg></span>
@@ -186,25 +166,20 @@
           </div>
           <div class="card__body">
             <div class="card__info">
-              <h3>Chicken Curry</h3>
-              <p class="cuisine">Biryani, Desserts, Kacchi</p>
-              <p class="price">Price Range <strong>₹250-₹550</strong></p>
+              <h3>SS Hyderabad</h3>
+              <p class="cuisine">Restaurant</p>
+              <p class="price">Discount <strong>20% OFF</strong></p>
             </div>
             <div class="action">
-              <button class="add" type="button">ADD</button>
-              <div class="stepper" hidden>
-                <button type="button" class="stepper__btn" data-step="-1" aria-label="Remove one Chicken Curry">&minus;</button>
-                <span class="stepper__qty" aria-live="polite">1</span>
-                <button type="button" class="stepper__btn" data-step="1" aria-label="Add one more Chicken Curry">+</button>
-              </div>
+              <button class="add" type="button">VIEW</button>
             </div>
           </div>
         </article>
-        <article class="card" data-name="mutton gravy">
+        <article class="card" data-name="dominos pizza">
           <div class="card__media">
-            <img src="mutton-gravy.jpg" alt="Mutton Gravy" loading="lazy" />
+            <img src="chiken0.png" alt="Dominos pizza" loading="lazy" />
             <span class="tag">Promoted</span>
-            <button class="bookmark" type="button" aria-pressed="false" aria-label="Save Mutton Gravy">
+            <button class="bookmark" type="button" aria-pressed="false" aria-label="Save Dominos pizza">
               <svg width="18" height="20"><use href="#i-bookmark" /></svg>
             </button>
             <span class="rating">4.3 <svg width="12" height="11"><use href="#i-star" /></svg></span>
@@ -212,17 +187,12 @@
           </div>
           <div class="card__body">
             <div class="card__info">
-              <h3>Mutton Gravy</h3>
-              <p class="cuisine">Biryani, Desserts, Kacchi</p>
-              <p class="price">Price Range <strong>₹250-₹550</strong></p>
+              <h3>Dominos pizza</h3>
+              <p class="cuisine">Restaurant</p>
+              <p class="price">Discount <strong>17% OFF</strong></p>
             </div>
             <div class="action">
-              <button class="add" type="button">ADD</button>
-              <div class="stepper" hidden>
-                <button type="button" class="stepper__btn" data-step="-1" aria-label="Remove one Mutton Gravy">&minus;</button>
-                <span class="stepper__qty" aria-live="polite">1</span>
-                <button type="button" class="stepper__btn" data-step="1" aria-label="Add one more Mutton Gravy">+</button>
-              </div>
+              <button class="add" type="button">VIEW</button>
             </div>
           </div>
         </article>
