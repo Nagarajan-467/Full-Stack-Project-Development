@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ordergo – Login</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@700&family=Sora:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./login.css">
+</head>
+<body>
+  <main class="page">
+    <section class="card">
+
+      <div class="hero">
+        <img src="image-60.png" alt="Chef welcoming you" />
+      </div>
+
+      <div class="panel">
+        <div class="brand">
+          <img src="logo-10.png" alt="Order" />
+          <span class="go">go</span>
+        </div>
+
+        <h1 class="title">Login your <span>Order!</span></h1>
+
+        <form id="loginForm" novalidate>
+          <label class="field">
+            <img src="arcticons-phone0.svg" alt="" />
+            <input type="tel" name="phone" placeholder="Phone Number" autocomplete="tel" inputmode="tel" required />
+          </label>
+
+          <button class="btn" type="submit">Continue</button>
+
+          <p class="signup">Don't have an account? <a class="link" href="/loginpage2_link/loginpage2/loginmain.html">Sign up</a></p>
+
+         
+        </form>
+      </div>
+
+    </section>
+  </main>
+
+  <script>
+    document.getElementById("loginForm").addEventListener("submit", function (e) {
+      e.preventDefault();
+      var phone = this.phone.value.replace(/\D/g, "");
+      if (phone.length < 10) { this.phone.focus(); this.phone.closest(".field").style.borderColor = "#e5484d"; return; }
+      try { sessionStorage.setItem("ordergo_phone", phone); } catch (err) {}
+      window.location.href = "otp.html";
+    });
+    document.querySelector("input[name=phone]").addEventListener("input", function () { this.closest(".field").style.borderColor = ""; });
+  </script>
+</body>
+</html>
